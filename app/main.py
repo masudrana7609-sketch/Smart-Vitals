@@ -121,7 +121,7 @@ def create_app(settings: Settings | None = None, classifier=None, notifier=None)
     # --- public ------------------------------------------------------------------------------------
 
     @app.get("/health")
-    def health(session: Session = Depends(db)):
+    def health():
         return {"status": "ok", "model": app.state.classifier.version}
 
     @app.post("/auth/login", response_model=TokenOut)
