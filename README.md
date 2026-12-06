@@ -47,11 +47,11 @@ Simulated by our own code (80 patients × 3 days for training; 30 patients for t
 
 Gradient boosting on each reading plus the median of the last 5 readings and the patient's SpO₂ scale, with the rule as a safety net (notebooks [02](notebooks/02_compare_models.ipynb) and [03](notebooks/03_fairness.ipynb)).
 
-| Measure (patients the model never saw) | Baseline | My model | My target |
-| -------------------------------------- | -------- | -------- | --------- |
-| Recall for Critical                    | 0.000    | 0.979 (16 test patients); 0.970 (all 80, cross-validated) | ≥ 0.90 |
-| False alarms per 100 Normal readings   | 0        | 0.66; 0.88 (cross-validated) | ≤ 5 |
-| F1 (macro)                             | 0.32     | 0.78     |           |
+| Measure (patients the model never saw) | Baseline | My model                                                  | My target |
+| -------------------------------------- | -------- | --------------------------------------------------------- | --------- |
+| Recall for Critical                    | 0.000    | 0.979 (16 test patients); 0.970 (all 80, cross-validated) | ≥ 0.90    |
+| False alarms per 100 Normal readings   | 0        | 0.66; 0.88 (cross-validated)                              | ≤ 5       |
+| F1 (macro)                             | 0.32     | 0.78                                                      |           |
 
 By group (risk, diabetes, age, conditions): 0.937 to 0.982. Details, the confusion matrix and the fairness chart: [`docs/results/`](docs/results/).
 
