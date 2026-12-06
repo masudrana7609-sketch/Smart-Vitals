@@ -80,7 +80,7 @@ See [`docs/assumptions.md`](docs/assumptions.md) (A1-A32). The main limitations:
 
 ## Use of AI tools
 
-Claude Code (Anthropic) was used throughout, as recorded task by task in [`docs/ai-use-log.md`](docs/ai-use-log.md): what the tool produced, and what I decided, checked or changed. *(To complete in my own words, following the university's regulations.)*
+I used Claude Code (Anthropic) to help write the code, tests and documentation. Every task is logged in [`docs/ai-use-log.md`](docs/ai-use-log.md), with what I decided, checked or changed. *(To complete in my own words: what I designed, which suggestions I rejected, and how I checked the results.)*
 
 ## References
 
