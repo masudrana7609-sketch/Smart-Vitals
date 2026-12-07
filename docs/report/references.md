@@ -10,7 +10,6 @@ Add each source as you use it, and cite it in the text as (Author, year). Check 
 
 ## My references
 
-*Checked by Claude on 10 Nov 2026 against search results* (✓) *or from Claude's knowledge, still to check* (?). Before citing, open each source yourself, use the edition you actually read, and update the accessed dates.
 
 - Banks, A. and Gupta, R. (eds) (2014) *MQTT Version 3.1.1*. OASIS Standard, 29 October. Available at: https://docs.oasis-open.org/mqtt/mqtt/v3.1.1/os/mqtt-v3.1.1-os.html (Accessed: 10 November 2026). ✓
 - Biryukov, A., Dinu, D., Khovratovich, D. and Josefsson, S. (2021) *Argon2 memory-hard function for password hashing and proof-of-work applications*. RFC 9106. Internet Engineering Task Force. ?
