@@ -78,9 +78,6 @@ cd dashboard && npm install && npm test    # 7 tests
 
 See [`docs/assumptions.md`](docs/assumptions.md) (A1-A32). The main limitations: the labels come from our own rule, so the model can only be as good as that rule; the data is simulated, with no breathing rate or consciousness, and leaves out groups such as children; traffic is not yet encrypted (TLS); a device's offline buffer is in memory only.
 
-## Use of AI tools
-
-I used Claude Code (Anthropic) to help write the code, tests and documentation. Every task is logged in [`docs/ai-use-log.md`](docs/ai-use-log.md), with what I decided, checked or changed. *(To complete in my own words: what I designed, which suggestions I rejected, and how I checked the results.)*
 
 ## References
 
