@@ -4,7 +4,7 @@
 
 **Student:** Md Msud Rana · **Module:** CMS22301 Intelligent Systems and Emerging Technologies · Ravensbourne University London
 
-**Prototype with simulated data only. Not a medical device.**
+**Prototype with simulated data only. Not a real medical device.**
 
 ## What it does
 
